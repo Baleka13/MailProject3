@@ -1,0 +1,20 @@
+"DateTime","ToEmail","Filename"
+"2025-08-01 20:20:20","balekasergej1@gmail.com","report.pdf"
+"2025-08-02 16:44:55","balekasergej1@gmail.com","report.pdf","SUCCESS","127.0.0.1"
+"2025-08-02 22:05:08","balekasergej1@gmail.com","report.pdf","FAILURE: Email sending failed","127.0.0.1"
+"2025-08-02 22:05:38","balekasergej1@gmail.com","report.pdf","SUCCESS","127.0.0.1"
+2025-08-02T23:27:53.657405,balekasergej1@gmail.com,report.pdf,SUCCESS,127.0.0.1
+2025-08-03T09:50:12.143836 | balekasergej1@gmail.com | report.pdf | SUCCESS | 127.0.0.1
+2025-08-03T09:50:21.813069 | balekasergej1@gmail.com | report.pdf | SUCCESS | 127.0.0.1
+"2025-08-03T10:50:56.715704","balekasergej1@gmail.com","report.pdf","SUCCESS","127.0.0.1"
+"2025-08-03T17:38:35.795758","bsv-client","baleka13@mail.ru","ul-1217700484814-20250716171425.pdf","SUCCESS","127.0.0.1"
+"2025-08-03T17:53:38.31549","bsv-client","baleka13@mail.ru","ul-1217700484814-20250716171425.pdf","SUCCESS","127.0.0.1"
+"2025-08-03T17:58:27.288387","bsv-client","baleka13@mail.ru","ul-1217700484814-20250716171425.pdf","SUCCESS","127.0.0.1"
+"2025-08-04T11:22:43.201468","bsv-client","baleka13@mail.ru","ul-1217700484814-2025071617142513417738902903416110.pdf","SUCCESS","127.0.0.1"
+"2025-08-04T11:23:49.438232","bsv-client","baleka13@mail.ru","ul-1217700484814-202507161714256372461239464210646.pdf","SUCCESS","127.0.0.1"
+"2025-08-04T11:36:49.802583","bsv-client","recipient@example.com","Баг.png","SUCCESS","127.0.0.1"
+"2025-08-04T11:37:18.834111","bsv-client","baleka13@mail.ru","Баг.png","SUCCESS","127.0.0.1"
+"2025-08-04T13:09:29.323164","bsv-client","baleka13@mail.ru","Баг.png","SUCCESS","127.0.0.1"
+"2025-08-05T16:09:00.040197","bsv-client","baleka13@mail.ru","Баг.png","SUCCESS","127.0.0.1"
+"2025-08-09T13:58:19.869476","bsv-client","sergei.baleka@yandex.ru","Баг.png","SUCCESS","127.0.0.1"
+"2025-08-09T13:58:47.758387","bsv-client1","sergei.baleka@yandex.ru","Баг.png","SUCCESS","127.0.0.1"
